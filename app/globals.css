@@ -1,0 +1,146 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #111111;
+    color: #e9e5de;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-inter), system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e9e5de;
+    background-color: #111111;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+    color: #f5f1e9;
+  }
+
+  ::selection {
+    background: #c6ad87;
+    color: #111111;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #c6ad87;
+    outline-offset: 3px;
+  }
+
+  input, textarea, select {
+    color-scheme: dark;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #77736c;
+  }
+
+  img {
+    background-color: #222222;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #111111;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #45413a;
+    border-radius: 10px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c6ad87;
+  }
+}
+
+@layer utilities {
+  .label-tracked {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #c6ad87;
+  }
+
+  .card-surface {
+    background-color: #1b1b1b;
+    border: 1px solid rgba(198, 173, 135, 0.13);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  }
+
+  .cta-shimmer {
+    background-image: linear-gradient(
+      110deg,
+      #c6ad87 0%,
+      #c6ad87 40%,
+      #e5d2b1 50%,
+      #c6ad87 60%,
+      #c6ad87 100%
+    );
+    color: #111111;
+    background-size: 220% 100%;
+    transition: background-position 0.6s ease;
+  }
+
+  .cta-shimmer:hover {
+    background-position: -100% 0;
+  }
+
+  .cta-shimmer-accent {
+    background-image: linear-gradient(
+      110deg,
+      #a88d66 0%,
+      #a88d66 40%,
+      #ddc49e 50%,
+      #a88d66 60%,
+      #a88d66 100%
+    );
+    color: #111111;
+    background-size: 220% 100%;
+    transition: background-position 0.6s ease;
+  }
+
+  .cta-shimmer-accent:hover {
+    background-position: -100% 0;
+  }
+
+  .skeleton-shimmer {
+    background: linear-gradient(
+      90deg,
+      #202020 25%,
+      #303030 50%,
+      #202020 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.8s ease-in-out infinite;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
