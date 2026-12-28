@@ -54,7 +54,7 @@ export const DEFAULT_HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-1',
     image_url:
-      'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=2000&q=85',
+      'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=75',
     heading: 'Quiet Form. Lasting Craft.',
     subheading:
       'The Autumn / Winter collection — architectural tailoring, vegetable-tanned leather, and raw ceramic vessels.',
